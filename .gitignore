@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# --- Visual Studio build output ---
+.vs/
+x64/
+Debug/
+Release/
+*.user
+client/bin/
+client/obj/
+*.vcxproj.filters.user
+
+# --- Runtime files created by the programs (not source code) ---
+# Server
+server/defensive.db
+server/received_files/
+# Client: secrets and generated identity - never commit private keys
+me.info
+priv.key
+
+# --- Archives ---
+*.zip
+tests/cpp/bin/
+tests/cpp/obj/
+tests/interop/bin/
+tests/interop/obj/
+
+# --- Course materials (kept locally, not published) ---
+/reference/
+/*.pdf
+/cksum.zip

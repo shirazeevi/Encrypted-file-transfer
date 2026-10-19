@@ -1,0 +1,11 @@
+# ruff configuration - mirrors flake8's defaults (pycodestyle E/W + pyflakes F)
+# so the code is clean under both tools, as the assignment requires.
+line-length = 79
+target-version = "py312"
+exclude = ["reference"]  # course-provided code, not part of the submission
+
+[lint]
+select = ["E", "W", "F"]
+# preview enables the remaining pycodestyle rules (E1xx/E2xx/E3xx) that
+# flake8 checks but stable ruff does not
+preview = true
